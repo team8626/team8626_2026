@@ -101,7 +101,7 @@ public class IntakeLinkage extends SubsystemBase {
   }
 
   public void deploy() {
-    io.setPosition(IntakeLinkageConstants.DEPLOY_ANGLE);
+    io.setVoltage(12);
   }
 
   private void updateTunables() {
